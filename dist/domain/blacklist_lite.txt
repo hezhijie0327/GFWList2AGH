@@ -1345,6 +1345,7 @@ alexanderstreet.com
 alexlur.org
 alfa.me
 alfabank.ru
+alfabank.sale
 alfabank.st
 alfadirect.ru
 alfera.in
@@ -2217,6 +2218,7 @@ arewereadyyet.com
 areyoucreditwise.com
 argo-bdp.com
 argotunnel.com
+arhivach.ng
 aria.ms
 arirangmeari.com
 ark.to
@@ -22743,6 +22745,7 @@ t-msedge.net
 t-ofp.ru
 t-pulse.ru
 t-splines.com
+t-static-wv.ru
 t-static.ru
 t-stekovka.ru
 t-tech.dev
@@ -22875,6 +22878,7 @@ taylorandfrancis.com
 taylorfrancis.com
 tb-esim.ru
 tb.pro
+tb.ru
 tbank-online.com
 tbank.ru
 tbcollege.org
@@ -25079,6 +25083,7 @@ vmwxw.com
 vnanchoi.ca
 vnet.link
 vnware.net
+vo.live
 voa.gov
 voa.mobi
 voaafaanoromoo.com

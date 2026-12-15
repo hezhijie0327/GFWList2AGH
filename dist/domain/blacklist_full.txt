@@ -1660,6 +1660,7 @@ alexanderstreet.com
 alexlur.org
 alfa.me
 alfabank.ru
+alfabank.sale
 alfabank.st
 alfadirect.ru
 alfera.com.hk
@@ -2833,6 +2834,7 @@ areyoucreditwise.com
 argo-bdp.com
 argotunnel.com
 argyllcollege.ac.uk
+arhivach.ng
 aria.ms
 ariadne.ac.uk
 aricd.ac.uk
@@ -30629,6 +30631,7 @@ t-mus.ac.uk
 t-ofp.ru
 t-pulse.ru
 t-splines.com
+t-static-wv.ru
 t-static.ru
 t-stekovka.ru
 t-tech.dev
@@ -30807,6 +30810,7 @@ taylorandfrancis.com
 taylorfrancis.com
 tb-esim.ru
 tb.pro
+tb.ru
 tbank-online.com
 tbank.ru
 tbcollege.org
@@ -33858,6 +33862,7 @@ vn.hao123.com
 vnanchoi.ca
 vnet.link
 vnware.net
+vo.live
 voa-11.akacast.akamaistream.net
 voa.gov
 voa.mobi
@@ -35518,7 +35523,6 @@ xiaomi.eu
 xiaoou.io
 xiaoou.tv
 xiaoshuobb.life
-xiaoxue.iis.sinica.edu.tw
 xiaoyaoge.xyz
 xiaxiaoqiang.net
 xicons.org
