@@ -847,6 +847,7 @@ addtoany.com
 addtodropbox.com
 addyoutube.com
 adelaidebbs.com
+adfox.ru
 adgoogle.net
 adguard-dns.com
 adguard-dns.io
@@ -924,6 +925,7 @@ adidastabletennis.com
 adidasusnews.com
 adinst.com
 admeld.com
+admetrica.ru
 adobe-aemassets-value.com
 adobe-audience-finder.com
 adobe-video-partner-finder.com
@@ -975,9 +977,11 @@ adporn.cc
 adpornu.xyz
 ads-pixiv.net
 ads-twitter.com
+adsadvisor.io
 adsense.com
 adsensecustomsearchads.com
 adsenseformobileapps.com
+adsgram.ai
 adskcloud.com
 adskcloud.net
 adskeng.net
@@ -1668,6 +1672,7 @@ amplifyframework.com
 amplitude.com
 ampproject.com
 ampproject.net
+ampproject.org
 ams02.space
 amsterdamhotescort.com
 amsterdamluxescort.com
@@ -1884,6 +1889,8 @@ apole.com
 apornotube.net
 aporntv.com
 apornvideo.com
+app-ads-services.com
+app-analytics-services-att.com
 app-dynamics.com
 app-measurement.net
 app-pay.jp
@@ -2160,6 +2167,7 @@ appstore.hk
 appstore.my
 appstore.ph
 appteka.store
+apptracer.ru
 appule.com
 appye.com
 appyq.com
@@ -4526,6 +4534,7 @@ bronto.com
 brookings.edu
 brotli.org
 brourou.com
+browser-intake-datadoghq.com
 browser.run
 brucewang.net
 brutalbdsmtube.com
@@ -5572,6 +5581,7 @@ clamwin.com
 clannad-movie.jp
 claravenger.com
 clarionproject.org
+clarity.ms
 clash.com
 clashmi.app
 clashmini.com
@@ -6342,6 +6352,7 @@ cutt.ly
 cve.org
 cwcams.com
 cxense.com
+cxhub.ru
 cy22.tv
 cyber-bay.info
 cyber-bay.org
@@ -6647,6 +6658,7 @@ dell.cd
 dell.cg
 dell.ch
 dell.cl
+dell.com
 dell.cz
 dell.de
 dell.dk
@@ -7305,6 +7317,8 @@ dotvpn.com
 doub.io
 doubibackup.com
 doubiyunbackup.com
+doubleclick.cn
+doubleclick.com
 doublethinklab.org
 doubmirror.cf
 douchi.space
@@ -8116,6 +8130,7 @@ enterprisemarketingportal.google
 enterprisepaging.com
 enterprisessl.com
 entnt.com
+entrust.cn
 entrust.com
 entrust.net
 entrustdatacard.com
@@ -8280,6 +8295,7 @@ escortamsterdam1.com
 escortdude.com
 escortgirls.be
 escortrankings.uk
+eset.com
 eset.eu
 eset.sk
 eset.systems
@@ -9409,6 +9425,7 @@ foundationdns.org
 fountmedia.io
 fourthinternational.org
 fourthns.systems
+fout.jp
 fox-corporation.com
 fox-news.com
 fox.com
@@ -10528,6 +10545,7 @@ gmodules.com
 gmoney.org
 gmopg.jp
 gmosign.com
+gmossp-sp.jp
 gmossp.jp
 gmp4.com
 gmx.net
@@ -10788,6 +10806,8 @@ google.vu
 google.ws
 googleacquisitionmigration.com
 googleadapis.com
+googleads-cn.com
+googleadsserving.cn
 googleapis.cn
 googleapps.com
 googlearth.com
@@ -11541,6 +11561,7 @@ hexxeh.net
 hey.boo
 heydoga.com
 heydouga.com
+heyuedi.com
 heywire.com
 heyzo.com
 hf-iphone.com
@@ -12708,6 +12729,7 @@ imore.com
 imovie.eu
 imoviegallery.com
 imoviestage.com
+impact-ad.jp
 impactdesignhub.com
 imperialbusiness.school
 imperiodefamosas.com
@@ -15612,6 +15634,7 @@ michill.jp
 mickey.tv
 mickybells.com
 micoach.com
+microad.jp
 microbit.org
 microsoft-falcon.io
 microsoft-give.com
@@ -16455,6 +16478,7 @@ ms-studiosmedia.com
 ms365surfaceoffer.com
 ms4dre.com
 msa-it.org
+msads.net
 mschallenge2018.com
 msdn.com
 msedge.net
@@ -16478,6 +16502,7 @@ msi.com
 msidentity.com
 msinnovationchallenge.com
 msk.ru
+msn.cn
 msn.com
 msn.net
 msnbc.com
@@ -16608,6 +16633,7 @@ my903.com
 my9nj.com
 myaccountglobalcash.com
 myactimes.com
+myadx.net
 myamateurgirls.net
 myamateurtv.com
 myanmar-porn.com
@@ -16988,6 +17014,7 @@ neiworks.com
 nejm.org
 nekoslovakia.net
 nekoxxx.com
+nelreports.net
 nenastran.com
 nengcard.com
 nenitas.club
@@ -18095,6 +18122,7 @@ opac-project.eu
 open-assistant.io
 openai.com
 openai.org
+openaifoundation.org
 openaimerge.com
 openallweb.com
 openamt.com
@@ -20804,6 +20832,8 @@ samair.ru
 sambaporno.com
 sambhota.org
 samebags.com
+samsungadhub.com
+samsungads.com
 samsungcloud.com
 samsungconsent.com
 samsungdm.com
@@ -21119,6 +21149,7 @@ services-apple.net
 services-exchange.com
 serviceshp.com
 servicetalk.io
+serving-sys.com
 serviporno.com
 sesawe.net
 sesawe.org
@@ -21708,6 +21739,7 @@ skybet.com
 skykiwi.com
 skylanders.com
 skylinktv.us
+skymansion.net
 skymatter.com
 skynet.be
 skyoceanrescue.com
@@ -22372,6 +22404,7 @@ steam-chat.com
 steam.tv
 steamcommunity.com
 steamconnecttest.com
+steamcontent.com
 steamdb.info
 steamdeck.com
 steamgames.com
@@ -22764,6 +22797,7 @@ t66y.com
 t91y.com
 taa-usa.org
 taaze.tw
+tabbit.ai
 tablesgenerator.com
 taboola.com
 tabooporn.tv
@@ -23704,6 +23738,7 @@ tparents.org
 tpension.ru
 tpornstars.com
 tr.com
+trace-flow.ru
 tracfone.com
 tracker.gg
 tracker.network
@@ -24992,6 +25027,7 @@ vixengroup.com
 vixvids.to
 vizvaz.com
 vjav.com
+vk-analytics.ru
 vk-apps.com
 vk-apps.ru
 vk-cdn.me
@@ -25628,6 +25664,8 @@ webtm.ru
 webtoons.com
 webtoonscorp.com
 webtype.com
+webvisor.com
+webvisor.org
 webwarper.net
 webworkerdaily.com
 wechatlawsuit.com
@@ -25884,6 +25922,7 @@ windowsmarketplace.com
 windowsphone-int.com
 windowsphone.com
 windowsphoneme.com
+windowssearch.com
 windowsuem.com
 windscribe.com
 windsurf.build
@@ -26744,6 +26783,7 @@ yaburi.men
 yaddal.tv
 yadi.sk
 yadori.club
+yads.tech
 yaeby.info
 yaeby.pro
 yahoo.ae
@@ -26848,6 +26888,8 @@ yammer.com
 yamoon.club
 yande.re
 yandex-bank.net
+yandex-metrica.ru
+yandex-net.ru
 yandex-team.com
 yandex-team.ru
 yandex.aero
@@ -26891,9 +26933,11 @@ yandexdataschool.com
 yandexdataschool.ru
 yandexgo.com
 yandexlyceum.ru
+yandexmetrica.com
 yandexwebcache.net
 yandexwebcache.org
 yangjianli.com
+yango-ads.com
 yango-b2b.com
 yango-team.com
 yango-tech.com
