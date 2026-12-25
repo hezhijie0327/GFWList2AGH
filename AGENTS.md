@@ -86,12 +86,12 @@ Every commit subject starts with a type prefix — `feat` / `fix` / `chore` / `d
 - Always add co-author information. If closing an issue in commit text, verify against `main` first: `gh issue view <issue-id>`.
 - Only ONE co-author line is allowed. If multiple agents contributed, aggregate into ONE entry.
 
-Format: `Co-authored-by: <AgentName> <Email>`
+Format: `Co-authored-by: <HarnessName> (<ModelName>) <Email>`
 
-Valid examples (choose EXACTLY ONE):
+Example:
 
-```
-Co-authored-by: ZCode <noreply@z.ai>
+```text
+Co-authored-by: OpenCode (Kimi K3.2 Flash) <noreply@opencode.ai>
 ```
 
 ## Documentation format
