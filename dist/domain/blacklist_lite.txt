@@ -977,6 +977,7 @@ adporn.cc
 adpornu.xyz
 ads-pixiv.net
 ads-twitter.com
+ads.yandex
 adsadvisor.io
 adsense.com
 adsensecustomsearchads.com
@@ -991,6 +992,7 @@ adskengpr.net
 adtcc.com
 adtidy.net
 adtidy.org
+adtrafficquality.google
 adult-h.com
 adult-home-videos.com
 adult-list.com
@@ -4541,7 +4543,6 @@ bronto.com
 brookings.edu
 brotli.org
 brourou.com
-browser-intake-datadoghq.com
 browser.run
 brucewang.net
 brutalbdsmtube.com
@@ -6523,7 +6524,6 @@ data18.com
 databank.ru
 datacenters.google
 datacloudmy.com
-datadoghq.com
 dataframeworks.com
 datalabour.com
 dataliberation.org
@@ -19950,6 +19950,7 @@ qbittorrent.org
 qbmengmei6.mom
 qckprn.com
 qcmod.xyz
+qcomgeo2.com
 qcpp1.net
 qctconnect.com
 qdiehzz7.me
@@ -22475,6 +22476,7 @@ steemitwallet.com
 steezylist.com
 steganos.com
 steganos.net
+stel.com
 stellasora.global
 stellasora.jp
 stepchina.com
@@ -24619,6 +24621,7 @@ v2.help
 v2board.com
 v2ex.co
 v2ex.com
+v2ex.pro
 v2fly.org
 v2mm.tech
 v2ph.com
@@ -26643,6 +26646,7 @@ xtom.nl
 xtom.sg
 xtom.social
 xtom.us
+xtracloud.net
 xtube.com
 xtubebdsm.com
 xtubezoo.com
@@ -26960,7 +26964,6 @@ yamoon.club
 yande.re
 yandex-bank.net
 yandex-metrica.ru
-yandex-net.ru
 yandex-team.com
 yandex-team.ru
 yandex.aero
@@ -27244,6 +27247,7 @@ youtube.cr
 youtube.cz
 youtube.de
 youtube.dk
+youtube.ec
 youtube.ee
 youtube.es
 youtube.fi
@@ -27252,8 +27256,10 @@ youtube.ge
 youtube.gr
 youtube.gt
 youtube.hk
+youtube.hn
 youtube.hr
 youtube.hu
+youtube.id
 youtube.ie
 youtube.in
 youtube.iq
@@ -27264,6 +27270,7 @@ youtube.jp
 youtube.kr
 youtube.kz
 youtube.la
+youtube.li
 youtube.lk
 youtube.lt
 youtube.lu
@@ -27305,6 +27312,7 @@ youtube.ua
 youtube.ug
 youtube.uy
 youtube.vn
+youtubebrandcast.com
 youtubecisco.com
 youtubecn.com
 youtubefanfest.com
@@ -27314,6 +27322,8 @@ youtubego.id
 youtubego.in
 youtubekids.com
 youtubemobilesupport.com
+youtubemusic.com
+youtubetv.com
 youversion.com
 youversionapi.com
 youwin.com
