@@ -20643,7 +20643,6 @@ mickey.tv
 mickybells.com
 micoach.com
 microad.co.jp
-microad.jp
 microbit.org
 microbusiness.ac.uk
 microgravity.ac.uk
@@ -31822,6 +31821,7 @@ tsundora.com
 tsuradou.noonvob.com
 tsyum.com
 tt-rss.org
+tt.ru
 tt1069.com
 ttc.ac.uk
 ttcdn-us.com
